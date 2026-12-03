@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>Liste</title></head>
+<body>
+<h1>Liste des équipements</h1>
+<a href="{% url 'equipement_create' %}">+ Ajouter</a> |
+<a href="{% url 'dashboard' %}">Dashboard</a>
+<hr>
+{% for e in equipements %}
+<p>
+<a href="{% url 'equipement_detail' e.pk %}">{{ e.nom }}</a>
+- {{ e.categorie }} - {{ e.etat }}
+</p>
+{% empty %}
+<p>Aucun équipement.</p>
+{% endfor %}
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Détail</title></head>
+<body>
+<h1>{{ equipement.nom }}</h1>
+<p><b>Catégorie :</b> {{ equipement.categorie }}</p>
+<p><b>État :</b> {{ equipement.etat }}</p>
+<p><b>Description :</b> {{ equipement.description }}</p>
+<p><b>Quantité :</b> {{ equipement.quantite }}</p>
+<p><b>Salle :</b> {{ equipement.salle }}</p>
+<a href="{% url 'equipement_update' equipement.pk %}">Modifier</a> |
+<a href="{% url 'equipement_delete' equipement.pk %}">Supprimer</a> |
+<a href="{% url 'equipement_list' %}">Retour</a>
+</body>
+</html>
